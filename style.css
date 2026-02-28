@@ -14,6 +14,10 @@ body {
   background: rgb(0, 16, 37);
 }
 
+button {
+  cursor: pointer;
+}
+
 .container {
   max-width: 1969px;
   padding: 0 112px;

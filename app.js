@@ -1,5 +1,5 @@
+// level section
 const levelCards = document.querySelector(".level .cards")
-
 
 const opportunitiesData = [
     "Monthly Theme(video + PDF)",
